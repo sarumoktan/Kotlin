@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Bus Ticket System</string>
+    <string name="title_activity_model">model</string>
+    <string name="title_activity_login.kt">Login.kt</string>
+    <string name="title_activity_login_view_model.kt">LoginViewModel.kt</string>
+    <string name="title_activity_user_view_model.kt">UserViewModel.kt</string>
+    <string name="title_activity_view_model">ViewModel</string>
+    <string name="title_activity_user_view_model">UserViewModel</string>
+    <string name="title_activity_login_activity.kt">LoginActivity.kt</string>
+    <string name="title_activity_forgot_password">ForgotPasswordActivity</string>
+    <string name="title_activity_registration">Registration</string>
+    <string name="title_activity_bus_booking">BusBooking</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_booking_history">BookingHistory</string>
+</resources>
